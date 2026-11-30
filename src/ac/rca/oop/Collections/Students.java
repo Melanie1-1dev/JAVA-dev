@@ -217,5 +217,26 @@ public class Students {
 
       System.out.println("Duplicate registrations: " + duplicateRegistrations);
 
+      HashMap<Integer, String> Learners = new HashMap<>();
+      Learners.put(101, "Alice");
+      Learners.put(102, "Melanie");
+      Learners.put(103, "Ornella");
+      Learners.put(104, "Nicole");
+      Learners.put(105, "Bebe");
+      Learners.put(106, "Twin");
+
+      System.out.println(Learners);
+
+      System.out.println(Learners.get(103));
+
+      System.out.println("Does it exists:(203):  " + Learners.containsKey(203));
+      System.out.println("Does he/she exists? (Alice): " + Learners.containsValue("Alice"));
+
+      Learners.remove(105);
+
+      System.out.println("Printing the updated one: " + Learners);
+
+      System.out.println("The size of the students entered: " + Learners.size());
+
     }
 }
