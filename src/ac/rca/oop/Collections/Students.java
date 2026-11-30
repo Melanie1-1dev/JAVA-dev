@@ -1,6 +1,11 @@
 package ac.rca.oop.Collections;
 
+import org.apache.commons.compress.archivers.ar.ArArchiveEntry;
+import org.apache.poi.util.ArrayUtil;
+
 import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
 
 public class Students {
     public static void main(String[] args) {
@@ -54,6 +59,101 @@ public class Students {
         System.out.println("Does it contain milk?: " + shoppingList.contains("Milk"));
         shoppingList.remove("Bread");
         System.out.println("The updated shoppinglist: " + shoppingList);
+
+        HashSet<String> student = new HashSet<>();
+
+        student.add("Alice");
+        student.add("Bob");
+        student.add("Eric");
+        students.add("Alice");
+        students.add("Peter");
+        students.add("Bob");
+        students.add("David");
+
+        System.out.println("Students: ");
+
+        for (String stud : student){
+            System.out.println(stud);
+        }
+
+        System.out.println("Total unique students: " + student.size());
+
+        System.out.println("Contains Eric: " + student.contains("Eric"));
+
+        System.out.println("Contains Mary: " + student.contains("Mary"));
+
+
+        HashSet<Integer> numb = new HashSet<>();
+
+        numb.add(10);
+        numb.add(20);
+        numb.add(30);
+        numb.add(40);
+        numb.add(10);
+        numb.add(20);
+        numb.add(20);
+        numb.add(50);
+        numb.add(30);
+
+        System.out.println("The given numbers are: " + numb);
+        System.out.println("The size of the given numbers: " + numb.size());
+
+        numb.remove(Integer.valueOf(40));
+        System.out.println("Does the 40 still exists? " + numb.contains(40));
+        System.out.println(" Does the 50 still exists? " + numb.contains(50));
+
+        System.out.println("After the updates: ");
+        System.out.println("The final output is: " + numb);
+
+
+      ArrayList<String> names = new ArrayList<>();
+      names.add("John");
+      names.add("Mary");
+      names.add("Peter");
+      names.add("John");
+      names.add("David");
+      names.add("Mary");
+      names.add("Eric");
+      System.out.println(names);
+      HashSet<String> uniqueNames = new HashSet<>();
+
+      uniqueNames.addAll(names);
+      System.out.println(" Hashset: " + uniqueNames);
+      System.out.println("The size of the arrayList is:" +names.size());
+      System.out.println("The size of the Hashset is: " + uniqueNames.size());
+
+
+      ArrayList<String> classA = new ArrayList<>();
+      ArrayList<String> classB = new ArrayList<>();
+      ArrayList<String> commonStudents = new ArrayList<>();
+
+
+      classA.add("Alice");
+      classA.add("Bob");
+      classA.add("Peter");
+      classA.add("David");
+      classA.add("Eric");
+
+      classB.add("Peter");
+      classB.add("Eric");
+      classB.add("Maru");
+      classB.add("John");
+      classB.add("Alice");
+
+
+      for (String studen:classA){
+        if(classB.contains(studen)){
+          commonStudents.add(studen);
+          System.out.print("The common students: ");
+          for (String stude : commonStudents){
+            System.out.println(stude);
+          }
+          System.out.println("Number of the common students: " + commonStudents.size());
+        }
+      }
+
+
+
 
     }
 }
