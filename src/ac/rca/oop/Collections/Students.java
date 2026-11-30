@@ -1,11 +1,14 @@
 package ac.rca.oop.Collections;
 
+import com.google.protobuf.Value;
 import org.apache.commons.compress.archivers.ar.ArArchiveEntry;
 import org.apache.poi.util.ArrayUtil;
 
+import java.security.Key;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
+import java.util.Map;
 
 public class Students {
     public static void main(String[] args) {
@@ -237,6 +240,52 @@ public class Students {
       System.out.println("Printing the updated one: " + Learners);
 
       System.out.println("The size of the students entered: " + Learners.size());
+
+      System.out.println("The other way of accessing the values: ");
+      Learners.forEach((key, value) ->{
+        System.out.println(key + ":" + value);
+      });
+
+HashMap<Integer, String> name = new HashMap<>();
+name.put(101, "Alice");
+name.put(102, "Melanie");
+name.put(103, "Mimi");
+name.put(104, "Nickyy");
+name.put(105, "Bebe");
+
+      System.out.println(name);
+      System.out.println("The total number of students are: " + name.size());
+
+      System.out.println("Does it exists:(103) " + name.containsKey(103));
+      System.out.println("The name of the student with ID 104 is: " + name.get(104));
+
+
+      HashMap<String, String> countries = new HashMap<>();
+      countries.put("Rwanda", "Kigali");
+      countries.put("Uganda", "Kampala");
+      countries.put("Kenya", "Nairobi");
+      countries.put("Tanzania", "Dodoma");
+      countries.put("Burundi", "Gitega");
+
+      for (Map.Entry<String, String> entry:countries.entrySet()){
+
+        System.out.println(entry.getKey() + ":" + entry.getValue());
+
+      }
+      System.out.println("The capital city of Rwanda: " + countries.get("Rwanda"));
+
+      System.out.println("Doess Kenya exists?: " + countries.containsKey("Kenya"));
+
+      System.out.println("Is kenya available as a value: " + countries.containsValue("Kenya"));
+
+      System.out.println("Is Kigali exists as a value: " + countries.containsValue("Kigali"));
+
+      countries.remove("Burundi");
+
+      System.out.println("The updated Hashmap: ");
+      for (Map.Entry<String, String> entry : countries.entrySet()){
+        System.out.println(entry.getKey() + ":" + entry.getValue());
+      }
 
     }
 }
