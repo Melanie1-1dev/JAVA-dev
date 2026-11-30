@@ -1,21 +1,19 @@
 package ac.rca.oop.Threading;
 
-public class MainProgram{
+public class MainProgram {
     public static void main(String[] args) {
-        Callme target=new Callme();
-        Caller obj1=new Caller(target,"Hello");
-        Caller obj2=new Caller(target,"synchronised");
-        Caller obj3=new Caller(target,"World");
-        obj1.t.start();
-        obj2.t.start();
-        obj3.t.start();
-        try{
-            obj1.t.join();
-            obj2.t.join();
-            obj3.t.join();
-        } catch (InterruptedException e) {
+        Thread thread=Thread.currentThread();
+        System.out.println("Current Thread:"+thread);
+        //Change the name of the Thread
+        thread.setName("My thread");
+        System.out.println("After name change:"+thread);
+        try {
+            for(int n=5;n>0;n--){
+                System.out.println(n);
+                Thread.sleep(1000);
+            }
+        }catch(InterruptedException e){
             System.out.println("Interrupted");
         }
     }
-
 }

@@ -152,8 +152,70 @@ public class Students {
         }
       }
 
+      ArrayList<Integer> results = new ArrayList<>();
+      results.add(80);
+      results.add(70);
+      results.add(80);
+      results.add(90);
+      results.add(60);
+      results.add(70);
+      results.add(80);
+      results.add(50);
+      results.add(90);
 
+      System.out.println("The original marks are: "  + results);
+      HashSet<Integer> result = new HashSet<>();
+      result.addAll(results);
 
+      System.out.println("The unique marks are: " + result);
+
+      System.out.println("The number of unique marks: " + result.size());
+
+      int highest = 0;
+      for (int mark: result){
+
+        if (mark > highest){
+          highest = mark;
+        }
+      }
+
+      System.out.println("Highest mark is: " + highest);
+
+      ArrayList<String> registereStudent = new ArrayList<>();
+
+      registereStudent.add("Melanie");
+      registereStudent.add("Ornella");
+      registereStudent.add("Nicole");
+      registereStudent.add("Alice");
+      registereStudent.add("Clever");
+      registereStudent.add("Nicole");
+      registereStudent.add("Samuel");
+      registereStudent.add("Ornella");
+
+      HashSet<String> uniqueName = new HashSet<>();
+
+      uniqueName.addAll(registereStudent);
+
+      System.out.println("The following are all students registered: " + registereStudent);
+      System.out.println("The following are the unique students from those registered: " + uniqueName);
+
+      System.out.println("The total number of registration: " + registereStudent.size());
+      System.out.println("The total number of unique students: " + uniqueName.size());
+
+      for (String stu:uniqueName){
+        System.out.println(stu);
+      }
+
+      int totalRegistrations = registereStudent.size();
+      int totaluniqueStudents = uniqueName.size();
+
+      int duplicateRegistrations = totalRegistrations-totaluniqueStudents;
+
+      System.out.println("Registration statistics: ");
+      System.out.println("Total registartions: " + totalRegistrations);
+      System.out.println("Unique students: " + totaluniqueStudents);
+
+      System.out.println("Duplicate registrations: " + duplicateRegistrations);
 
     }
 }
