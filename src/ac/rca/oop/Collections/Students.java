@@ -5,10 +5,7 @@ import org.apache.commons.compress.archivers.ar.ArArchiveEntry;
 import org.apache.poi.util.ArrayUtil;
 
 import java.security.Key;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.Map;
+import java.util.*;
 
 public class Students {
     public static void main(String[] args) {
@@ -286,6 +283,48 @@ name.put(105, "Bebe");
       for (Map.Entry<String, String> entry : countries.entrySet()){
         System.out.println(entry.getKey() + ":" + entry.getValue());
       }
+
+      ArrayList<Integer> numbers = new ArrayList<>();
+
+      numbers.add(10);
+      numbers.add(20);
+      numbers.add(30);
+      numbers.add(40);
+      numbers.add(50);
+      numbers.add(60);
+
+      Iterator<Integer> iterator = numbers.iterator();
+
+      while(iterator.hasNext()){
+        Integer number = iterator.next();
+
+        System.out.println(number);
+      }
+      ArrayList<Integer> number = new ArrayList<>();
+
+      number.add(10);
+      number.add(20);
+      number.add(35);
+      number.add(40);
+      number.add(15);
+      number.add(50);
+      number.add(25);
+
+      System.out.println("Original numbers: " + number);
+
+      Iterator<Integer> iterator1 = number.iterator();
+
+      while(iterator1.hasNext()){
+        Integer num = iterator1.next();
+
+        if (num > 30){
+          iterator1.remove();
+        }
+
+      }
+
+      System.out.println("Remaining numbers: " + number);
+
 
     }
 }
