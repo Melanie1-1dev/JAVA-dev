@@ -26,5 +26,49 @@ public class Exception {
 
         System.out.println("Program finished");
 
+        String text = "Hello";
+
+        try{
+            int number = Integer.parseInt(text);
+            System.out.println(number);
+        }
+
+        catch (NumberFormatException e){
+            System.out.println("The string is not a valid number");
+        }
+
+        int marks = 80;
+        int total = 0;
+
+        try{
+            int result = marks/total;
+            System.out.println(result);
+        }
+        catch (ArithmeticException e){
+            System.out.println("Cannot divide by zero");
+        }
+        finally {
+            System.out.println("Marks calculation completed");
+        }
+
+        int[] numbers = {5, 10, 15};
+        String texts = "abc";
+
+        try{
+            System.out.println(numbers[6]);
+
+        }
+        catch (ArrayIndexOutOfBoundsException e){
+            System.out.println("Array index error");
+
+        }
+        try{
+            int number = Integer.parseInt(texts);
+            System.out.println(number);
+        }
+        catch (NumberFormatException e){
+            System.out.println("Number format error");
+        }
+
     }
 }
