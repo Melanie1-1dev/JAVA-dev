@@ -326,5 +326,41 @@ name.put(105, "Bebe");
       System.out.println("Remaining numbers: " + number);
 
 
+      HashMap<String, Integer> studMarks = new HashMap<>();
+      studMarks.put("Alice", 75);
+      studMarks.put("Bob", 35);
+      studMarks.put("David", 80);
+      studMarks.put("Eric", 45);
+      studMarks.put("Peter", 60);
+      studMarks.put("Mary", 25);
+
+      System.out.println("All the students before removing anyone: ");
+      for (Map.Entry<String, Integer> entry:studMarks.entrySet()){
+
+        System.out.println(entry.getKey() + ":" + entry.getValue());
+
+      }
+
+      Iterator<Map.Entry<String, Integer>> iterator2 = studMarks.entrySet().iterator();
+
+      while(iterator2.hasNext()){
+        Map.Entry<String, Integer> entry = iterator2.next();
+
+        Integer mark = entry.getValue();
+
+        if(mark < 50 ){
+          iterator2.remove();
+
+        }
+
+        System.out.println("\n Students who passed: ");
+        for (Map.Entry<String, Integer> entryy : studMarks.entrySet()){
+          System.out.println(entry.getKey() + ":" + entryy.getValue());
+        }
+
+        System.out.println("Number of stu7dents who passed: " + studMarks.size());
+
+      }
+
     }
 }
