@@ -70,5 +70,31 @@ public class Exception {
             System.out.println("Number format error");
         }
 
+        try{
+            System.out.println("Starting the program");
+            int result = 10 / 0;
+        }
+        catch (ArithmeticException e){
+            System.out.println("Error caught");
+        }
+        finally {
+            System.out.println("Program ending");
+        }
+        System.out.println("Outside exception handling");
+
+        int age = 15;
+
+        try{
+            if (age < 18){
+                throw new IllegalArgumentException();
+
+            }
+            System.out.println("You are eligible");
+
+        }
+        catch (IllegalArgumentException e){
+            System.out.println("You are not eligible");
+        }
+
     }
 }
