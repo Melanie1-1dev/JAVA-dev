@@ -1,6 +1,8 @@
 package ac.rca.oop.Exceptions;
 
 public class Exception {
+
+
     public void main(String[] args) {
         int num1 = 20;
         int num2 = 0;
@@ -95,6 +97,8 @@ public class Exception {
         catch (IllegalArgumentException e){
             System.out.println("You are not eligible");
         }
+
+
 
     }
 }

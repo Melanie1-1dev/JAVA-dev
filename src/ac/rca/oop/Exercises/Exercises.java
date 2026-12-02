@@ -1,0 +1,46 @@
+package ac.rca.oop.Exercises;
+
+public class Exercises {
+    public static void main(String [] args){
+    int x = 15;
+    int z = 16;
+    for(int i =0; i < 20; i++){
+        if (i == x)
+            break;
+            else if (i == z)
+                continue;
+
+        System.out.println(i);
+
+        }
+
+    int day = 7;
+
+    switch(day){
+        case 1:
+            System.out.println("Monday");
+            break;
+        case 2:
+            System.out.println("Tuesday");
+            break;
+        case 3:
+            System.out.println("Wensday");
+            break;
+        case 4:
+            System.out.println("Thursday");
+            break;
+        case 6:
+            System.out.println("Saturday");
+            break;
+        case 7:
+            System.out.println("Sunday");
+            break;
+        case 5:
+            System.out.println("Friday");
+            break;
+        default:
+            System.out.println("Invalid input");
+    }
+
+    }
+}
