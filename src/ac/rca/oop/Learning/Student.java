@@ -4,6 +4,10 @@ public class Student {
     String name;
     int age;
 
+    void displayPerson(){
+        System.out.println(name);
+        System.out.println(age);
+    }
     void study() {
         System.out.println(name + " is studying");
     }
@@ -31,7 +35,33 @@ public class Student {
             System.out.println("The car is moving");
         }
     }
+
+    static class Studen{
+        private int age;
+
+        public void setAge(int age){
+            if (age >0){
+                this.age = age;
+            }
+        }
+        public int getAge(){
+            return age;
+        }
+    }
+    static class Learner extends Student{
+        String school;
+
+        void displayLearner(){
+            System.out.println(school);
+        }
+    }
         public static void main(String[] args) {
+
+        Studen studen = new Studen();
+
+        studen.setAge(13);
+            System.out.println(studen.getAge());
+
             Student S1 = new Student();
 
             S1.name = "Alice";
@@ -51,6 +81,14 @@ public class Student {
             System.out.println(c.add(5, 3, 2));
             System.out.println(c.add(5.5, 2.5));
 
+            Student student = new Student();
+            student.name = "Melanie n";
+            student.age = 18;
+            Learner learner = new Learner();
+            learner.school = "RCA";
+
+            student.displayPerson();
+            learner.displayLearner();
 
         }
     }
