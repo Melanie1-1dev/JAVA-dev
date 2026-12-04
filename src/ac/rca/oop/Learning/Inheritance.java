@@ -12,6 +12,14 @@ public class Inheritance {
         }
     }
 
+    static class Ddog extends Animal{
+        @Override
+        void sound(){
+            System.out.println("Dog barks");
+        }
+
+    }
+
     static class Dog extends Animal{
         void  bark(){
             System.out.println("Barking");
@@ -49,6 +57,7 @@ public class Inheritance {
             this.age = age;
 
         }
+
     }
 public static void main(String[] args){
 Dog dog = new Dog();
@@ -64,6 +73,9 @@ cat.meow();
 
 Student student = new Student("Alice", 18);
     System.out.println("Student: " + student.name + ", Age: " + student.age);
+
+    Ddog d = new Ddog();
+    d.sound();
 
 }
 
