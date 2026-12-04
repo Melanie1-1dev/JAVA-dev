@@ -1,5 +1,9 @@
 package ac.rca.oop.Learning;
 
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
 class Student implements Comparable<Student>{
     int id;
     String firstName;
@@ -52,8 +56,21 @@ class Student implements Comparable<Student>{
         return "ID: " + id
                 + "First name: " + firstName
                 + "Last name: " + lastName
-                +
+                + "Grade: " + grade;
     }
 }
 public class Management {
+    public static void main(String[] args){
+        Set<Student> studentSet = new HashSet<>();
+        Student s1 = new Student(101, "Melanie", "Uwimana", 85.5);
+        Student s2 = new Student(102, "Mary", "Brown", 75.0);
+        Student s3 = new Student(103, "David", "Adams", 90.0);
+
+        studentSet.add(s1);
+        studentSet.add(s2);
+        studentSet.add(s3);
+
+
+
+    }
 }
